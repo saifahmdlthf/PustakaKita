@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "book_id": 1,
+    "book_title": "Arden",
+    "member_id": 1,
+    "member_name": "Ari Lasso",
+    "loan_date": "2026-11-20",
+    "status": "Dipinjam"
+  },
+  {
+    "id": 2,
+    "book_id": 2,
+    "book_title": "Cazia",
+    "member_id": 2,
+    "member_name": "Roby Rantung",
+    "loan_date": "2026-11-18",
+    "status": "Dikembalikan"
+  }
+]

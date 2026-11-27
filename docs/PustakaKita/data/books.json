@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Laskar Pelangi",
+    "author": "Andrea Hirata",
+    "category": "Fiksi",
+    "year": "2005",
+    "stock": 4
+  },
+  {
+    "id": 2,
+    "title": "Cazia",
+    "author": "saifahmdlthf",
+    "category": "Reflektif",
+    "year": "2026",
+    "stock": 90
+  },
+  {
+    "id": 3,
+    "title": "Arden",
+    "author": "Murphiction",
+    "category": "Fiksi",
+    "year": "2028",
+    "stock": 999999
+  }
+]
